@@ -1,11 +1,11 @@
 # clipping-detect
 
-Circuito detector de clipping para audio, pensado para monitorear saturación y ayudar a proteger o diagnosticar etapas de amplificación.
+Detector de clipping para audio, orientado a identificar cuándo una señal o amplificador está entrando en saturación.
+
+## Propósito del proyecto
+Este circuito busca ayudar en monitoreo y diagnóstico de audio, detectando condiciones de recorte para proteger altavoces, ajustar ganancia o mejorar la puesta a punto de una etapa de potencia.
 
 ## Qué incluye
-- esquemáticos o archivos de diseño en KiCad
-- PCB o documentación asociada
-- base reutilizable para análisis, fabricación o mejora del proyecto
-
-## Propósito general
-Este repositorio busca concentrar el diseño de hardware del proyecto en un formato editable y reutilizable, facilitando pruebas, documentación y futuras iteraciones del circuito.
+- esquemático del detector
+- PCB desarrollada en KiCad
+- base útil para integración en amplificadores o instrumentos de prueba
